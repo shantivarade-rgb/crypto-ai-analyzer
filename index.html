@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crypto AI Analyzer</title>
+<style>
+body {
+  background:#080d18;
+  color:white;
+  font-family:Arial;
+  padding:15px;
+}
+h1 {color:#00e5a0;text-align:center;}
+.card {
+  background:#151e30;
+  padding:18px;
+  margin:15px 0;
+  border-radius:14px;
+}
+select,button {
+  width:100%;
+  padding:14px;
+  margin:8px 0;
+  border:0;
+  border-radius:8px;
+  font-size:16px;
+}
+button {
+  background:#00c98d;
+  color:black;
+  font-weight:bold;
+}
+.value {color:#00e5a0;font-size:22px;}
+</style>
+</head>
+<body>
+
+<h1>🤖 CRYPTO AI</h1>
+<p style="text-align:center">Smart Trading Analyzer</p>
+
+<div class="card">
+<h3>Select Market</h3>
+<select id="coin">
+<option>BTCUSD</option>
+<option>ETHUSD</option>
+<option>XRPUSD</option>
+<option>XAUTUSD</option>
+</select>
+
+<h3>Timeframe</h3>
+<select>
+<option>5 Minutes</option>
+<option>15 Minutes</option>
+<option>1 Hour</option>
+</select>
+
+<button onclick="analyze()">ANALYZE MARKET</button>
+</div>
+
+<div class="card">
+<h3>AI Trading Signal</h3>
+<p id="signal" class="value">WAITING...</p>
+<p id="entry">Entry: --</p>
+<p id="sl">Stop Loss: --</p>
+<p id="target">Target: --</p>
+<p id="status">Demo interface only. No live data connected.</p>
+</div>
+
+<script>
+function analyze() {
+ document.getElementById("signal").innerText="NO LIVE DATA";
+ document.getElementById("entry").innerText="Entry: Not available";
+ document.getElementById("sl").innerText="Stop Loss: Not available";
+ document.getElementById("target").innerText="Target: Not available";
+ document.getElementById("status").innerText=
+ "Connect verified market data before analysis.";
+}
+</script>
+
+</body>
+</html>
